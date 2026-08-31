@@ -2,8 +2,6 @@
 
 A [Claude Code skill](https://docs.claude.com/en/docs/claude-code/skills) that checks blog content against AI Overview / LLM-citation best practices ("AEO" — Answer Engine Optimization).
 
-Based on an internal AI Overview & LLM Best Practices guide (SALT.agency, Aug 2026), reworked into a checklist an LLM can apply directly to a draft or a content brief.
-
 ## Why
 
 LLMs don't read a post as one narrative — text gets chunked into passages, and each passage is embedded and retrieved independently against a search query. A self-contained section with a quotable, front-loaded answer can get cited on its own; a section that leans on "as mentioned above" or an unresolved "it" can't. Every rule in this skill is a consequence of that one fact.
